@@ -1,5 +1,5 @@
 git+https://github.com/lucasb-eyer/pydensecrf.git
 visdom==0.1.8.9
-tqdm==4.54.0
+tqdm==4.66.3
 easydict==1.9
 tensorboard_logger==0.1.0
